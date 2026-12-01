@@ -32,7 +32,7 @@ on an AMD FX-6300 and a Radeon RX 580.
 
 - [**COGBox-linux**](https://github.com/deadlynch/COGBox-linux) — native Linux builds of Gears of War 1, 2, 3 and
   Judgment, based on [Shagg's COGBox](https://github.com/Shagg88/COGBox) (static recompilations of the Xbox 360
-  games). No Wine or Proton: Vulkan and the COGBox launcher ported to Linux, in one AppImage. It also fixes Gears 2's
+  games). No Wine or Proton: Vulkan, the COGBox launcher ported to Linux and online play through the COGBox server, in one AppImage. It also fixes Gears 2's
   new-area texture stutter and turns real occlusion culling back on in Gears 1, both sent upstream
   ([#532](https://github.com/Shagg88/COGBox/pull/532), [#533](https://github.com/Shagg88/COGBox/pull/533),
   [#534](https://github.com/Shagg88/COGBox/pull/534)).

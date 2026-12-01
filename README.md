@@ -3,13 +3,14 @@
 SysAdmin from Curitiba, Brazil. Windows and Linux infrastructure — Active Directory, RDS, file servers, networking.
 I like the problems nobody else wants to touch, and I script anything I have to do twice.
 
-Outside work I break old hardware on purpose. Right now: getting Zelda running natively on a Phenom II from 2010.
+Outside work I break old hardware on purpose. Right now: the Gears of War recompilations running natively on Linux,
+on an AMD FX-6300 and a Radeon RX 580.
 
 <p>
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
   <img src="https://img.shields.io/badge/Windows_Server-0078D6?style=flat-square&logo=windows&logoColor=white" />
   <img src="https://img.shields.io/badge/Active_Directory-0078D4?style=flat-square&logo=microsoft&logoColor=white" />
@@ -26,21 +27,27 @@ Outside work I break old hardware on purpose. Right now: getting Zelda running n
   roll back if it breaks. Has tests and CI.
 - [**dayz-ce-tool**](https://github.com/deadlynch/dayz-ce-tool) — edit the server's loot economy without opening a
   24,000-line XML.
-- [**rocky_desktop**](https://github.com/deadlynch/rocky_desktop) and [**tcp_tuning**](https://github.com/deadlynch/tcp_tuning)
-  — my runbooks (in Portuguese): Rocky Linux workstation on AD, and TCP tuning for SMB servers.
 
-### Old hardware stuff
+### Games and old hardware
 
-[TotK Recomp](https://github.com/valentderah/totk-pc-recomp) and [Savage Wind Recomp](https://github.com/Revivedx/SavageWindRecomp)
-turn Switch Zelda games into native PC code. They need SSE4, and my Phenom II doesn't have it. So I ported them.
+- [**COGBox-linux**](https://github.com/deadlynch/COGBox-linux) — native Linux builds of Gears of War 1, 2, 3 and
+  Judgment, based on [Shagg's COGBox](https://github.com/Shagg88/COGBox) (static recompilations of the Xbox 360
+  games). No Wine or Proton: Vulkan and the COGBox launcher ported to Linux, in one AppImage. It also fixes Gears 2's
+  new-area texture stutter and turns real occlusion culling back on in Gears 1, both sent upstream
+  ([#532](https://github.com/Shagg88/COGBox/pull/532), [#533](https://github.com/Shagg88/COGBox/pull/533),
+  [#534](https://github.com/Shagg88/COGBox/pull/534)).
+- [**phenom-kernel-patches**](https://github.com/deadlynch/phenom-kernel-patches) — local amdgpu kernel patches for my
+  old gaming PC. One of them weakens a security check and was rejected upstream, so read the caveats first.
+- [**DOOM-Project**](https://github.com/deadlynch/DOOM-Project) — id Software's original DOOM source, building on
+  modern Linux.
 
-- [**totk-pc-recomp-k10**](https://github.com/deadlynch/totk-pc-recomp-k10) — K10 build, a checker that rejects any
-  instruction the CPU can't run, builds trained on the machine that plays them, and a Steam Deck profile.
-- [**SavageWindRecomp-K10**](https://github.com/deadlynch/SavageWindRecomp-K10) — same port, plus a Linux fix for
-  everyone: the Vulkan recorder thread never started.
+Also merged upstream: a Linux fiber stack fix in [TotK Recomp](https://github.com/valentderah/totk-pc-recomp/pull/762).
 
-One fix merged upstream ([#762](https://github.com/valentderah/totk-pc-recomp/pull/762)), one in review
-([#995](https://github.com/valentderah/totk-pc-recomp/pull/995)). Made with Claude Code. Every number I post was
-measured on real hardware — if I didn't measure it, I don't claim it.
+### Small tools
 
-Thanks to valentderah, Revivedx and everyone behind the original projects.
+- [**cecierj-downloader**](https://github.com/deadlynch/cecierj-downloader) — downloads the CECIERJ/CEDERJ Computer
+  Systems video lectures, keeping the folders by semester and subject. For personal study.
+
+Made with Claude Code. Every number I post was measured on real hardware — if I didn't measure it, I don't claim it.
+
+Thanks to Shagg and the COGBox contributors, the rexglue SDK, valentderah, and everyone behind the original projects.
